@@ -1,0 +1,21 @@
+
+
+Test Document for AI Assistant
+
+This is a sample document to test the file upload feature of the Personal AI Assistant.
+
+Artificial Intelligence (AI) has become one of the most transformative technologies of our time. 
+From healthcare to finance, from transportation to entertainment, AI is reshaping how we live, work, and interact.
+
+Machine learning algorithms can now process vast amounts of data, recognize patterns, and make predictions 
+with unprecedented accuracy. Deep learning, a subset of machine learning, has enabled breakthroughs in 
+image recognition, natural language processing, and autonomous systems.
+
+The future of AI holds immense promise, but also raises important ethical questions about privacy, 
+bias, and the future of human labor. As we continue to develop these powerful tools, it's crucial 
+that we do so responsibly and with careful consideration of their societal impact.
+EOF
+echo "Test text file created!"
+
+Observation: Test text file created!
+Exit code: 0
